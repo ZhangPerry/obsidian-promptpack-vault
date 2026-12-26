@@ -1,0 +1,10 @@
+{
+  "id": "promptpack-vault",
+  "name": "PromptPack Vault",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Bundle active notes, linked wikilinks, folders, or tags into clean AI prompt context with token budgeting and local secret redaction. 100% offline.",
+  "author": "PerryZ",
+  "authorUrl": "https://github.com/ZhangPerry",
+  "isDesktopOnly": false
+}
